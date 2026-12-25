@@ -1,2 +1,2 @@
 date,universe_total,scored,rejected,skipped,coverage_pct,reject_download_empty_or_no_close,reject_too_few_raw_bars,reject_price_below_min,reject_stale_ratio,reject_too_few_non_outlier_bars,reject_fetch_exception,reject_misc,skip_insufficient_overlap,skip_invalid_perf,skip_below_rs_min,skip_misc
-2026-11-11,956,539,417,4,56.38,42,4,3,368,0,0,0,0,0,4,0
+2026-12-25,956,561,395,5,58.68,48,3,2,341,0,1,0,0,0,5,0
